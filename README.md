@@ -1,86 +1,93 @@
-# Hi there! I'm Maruthi 👋
+# Hi there! I'm Maruthi Sundar 👋
 
-**AI & Cloud Engineering Student • LLM Agents • RAG Systems • NLP • Vector Search**
-
-Passionate about building AI systems that actually work — from embeddings → RAG → agents → deployment.
-
----
-
-## ⚡ About Me
-- 🎓 B.Tech CSE @ KL University  
-- 🤖 Working on AI products using Python, TensorFlow & LangChain  
-- 🔍 Exploring multi-agent systems, retrieval strategies, and advanced prompting  
-- 🧠 Obsessed with RAG pipelines, LLM agents, and embeddings  
-- 🛠️ Love building real-world, practical AI solutions  
+Welcome to my GitHub profile! I'm an AI enthusiast and student developer who loves building meaningful, practical AI systems.  
+I enjoy working at the intersection of **RAG, LLM Agents, NLP, and backend deployment**, and I’m always exploring how to turn real-world challenges into scalable AI-powered products.
 
 ---
 
-## 🔭 What I'm Currently Working On
-- A complete **RAG pipeline** (embeddings → vector DB → generator)  
-- **LLM agents** that perform multi-step tasks with tool execution  
-- **Nyra AI Agent Bot** (Rasa + LangChain + tool integrations)  
-- Lightweight deployment APIs (FastAPI + Flask)
+## 🔭 I'm currently working on:
+- Full **RAG pipelines** (embeddings → vector DB → generator)
+- **LLM Agents** with tool calling and multi-step reasoning  
+- **Nyra AI Agent Bot** (Rasa + LangChain)  
+- AI-powered automation tools  
+- Scalable backend APIs for AI models (FastAPI)  
 
----
+## 🌱 I'm currently learning:
+- Vector search optimization (FAISS / ChromaDB)  
+- Multi-Agent orchestration  
+- Prompt engineering at an advanced level  
+- Rasa custom action servers  
+- Embedding evaluation techniques  
 
-## 🌱 What I'm Currently Learning
-- Advanced Prompt Engineering  
-- Multi-agent orchestration  
-- Vector databases (FAISS, ChromaDB)  
-- Evaluation strategies for RAG systems  
-- Embedding optimization  
+## 🤝 I'm looking to collaborate on:
+- AI/ML projects  
+- RAG systems  
+- Agent frameworks  
+- NLP-based automation  
+- AI research tools  
+
+## 💬 Ask me about:
+- RAG systems  
+- Embeddings  
+- Vector databases  
+- LangChain & LLM Agents  
 - NLP pipelines  
+- Python backend development (Flask / FastAPI)  
+
+## 📫 How to reach me:
+📧 **maruthi.maddula1@gmail.com**
 
 ---
 
-## 🧰 Tech I Work With
+## 🧰 Tools & Technologies
 
-### **AI / ML**
-- Python · TensorFlow · Hugging Face · LangChain  
-- Embeddings · Sentence-Transformers  
-- RAG Systems · Vector Search  
-- FAISS · ChromaDB  
-- Prompt Engineering · NLP  
-- LLM Agents · Multi-Agent Systems  
+### Languages
+`Python` `JavaScript` `Java`
 
-### **Backend**
-- FastAPI · Flask · Django  
+### AI / ML
+`TensorFlow` `LangChain` `Sentence-Transformers` `FAISS` `ChromaDB`  
+`OpenAI` `HuggingFace` `Embeddings` `RAG` `LLM Agents` `NLP`
 
-### **Bots**
-- Rasa · Action Servers · Custom Tools  
+### Backend
+`FastAPI` `Flask` `Django`
 
-### **Other Tools**
-- Git · GitHub · VS Code · Postman  
-- Google Antigravity IDE  
+### Bots & Agents
+`Rasa` `LLM Tools` `Agent Workflows`
+
+### Developer Tools
+`Git` `GitHub` `Postman` `VS Code` `Google Antigravity`
+
+### Design/Product
+`Figma`  
 
 ---
 
-## 🚀 Featured Projects
+# 🎯 Fun Projects I've Worked On
 
-### **🔹 AI-Powered Car Part Recognition & Smart Suggestions**
-- Maps images → embeddings → RAG retrieval for manuals & part suggestions  
+### **🔹 AI-Powered Car Part Recognition**
+→ Identifies car parts using CV + RAG, providing manuals, part info, and suggestions.
 
-### **🔹 RAG Pipeline (Embeddings → Vector DB → Generation)**
-- Uses Sentence-Transformers, FAISS/ChromaDB, and a generation layer  
-- Includes scripts for index rebuild and evaluation  
+### **🔹 RAG Pipeline**
+→ Full pipeline with embeddings, chunking, vector search, generator logic, evaluation.
 
-### **🔹 Nyra — LLM Agent Bot**
-- Multi-step agent with tools + action server integration  
+### **🔹 Nyra AI Agent Bot**
+→ A multi-step conversational agent using Rasa + LangChain with custom tool integration.
 
 ### **🔹 Credit Card Fraud Detection**
-- Feature engineering + model comparison + evaluation  
+→ Anomaly detection, model comparison, metrics evaluation.
 
 ---
 
-## 📊 GitHub Stats
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=maruthi-0101&layout=compact)
-![Stats](https://github-readme-stats.vercel.app/api?username=maruthi-0101&show_icons=true)
+# 📊 GitHub Status
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=maruthi-0101&layout=compact&theme=tokyonight)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maruthi-0101&show_icons=true&theme=tokyonight)
 
 ---
 
-## 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/maruthi-sundar-22ab76109/  
-- X: https://x.com/maruthisundar1  
-- Email: maruthi.maddula1@gmail.com  
+# 🤝 Let's Connect
+**LinkedIn:** https://www.linkedin.com/in/maruthi-sundar-22ab76109/  
+**X (Twitter):** https://x.com/maruthisundar1  
 
-_"I build practical AI systems — from embeddings to agents."_
+> “I build practical AI systems — from embeddings to agents.”  
