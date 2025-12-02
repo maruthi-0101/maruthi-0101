@@ -1,93 +1,69 @@
-# Hi there! I'm Maruthi Sundar 👋
+# Hi there! I'm M Sree Maruthi Sundar 👋
 
-Welcome to my GitHub profile! I'm an AI enthusiast and student developer who loves building meaningful, practical AI systems.  
-I enjoy working at the intersection of **RAG, LLM Agents, NLP, and backend deployment**, and I’m always exploring how to turn real-world challenges into scalable AI-powered products.
-
----
-
-## 🔭 I'm currently working on:
-- Full **RAG pipelines** (embeddings → vector DB → generator)
-- **LLM Agents** with tool calling and multi-step reasoning  
-- **Nyra AI Agent Bot** (Rasa + LangChain)  
-- AI-powered automation tools  
-- Scalable backend APIs for AI models (FastAPI)  
-
-## 🌱 I'm currently learning:
-- Vector search optimization (FAISS / ChromaDB)  
-- Multi-Agent orchestration  
-- Prompt engineering at an advanced level  
-- Rasa custom action servers  
-- Embedding evaluation techniques  
-
-## 🤝 I'm looking to collaborate on:
-- AI/ML projects  
-- RAG systems  
-- Agent frameworks  
-- NLP-based automation  
-- AI research tools  
-
-## 💬 Ask me about:
-- RAG systems  
-- Embeddings  
-- Vector databases  
-- LangChain & LLM Agents  
-- NLP pipelines  
-- Python backend development (Flask / FastAPI)  
-
-## 📫 How to reach me:
-📧 **maruthi.maddula1@gmail.com**
+Welcome to my GitHub profile! I'm an AI & Cloud Engineering student and tech enthusiast who loves to create, learn, and build meaningful AI systems.  
+I enjoy working at the intersection of **AI, RAG systems, LLM agents, NLP, and backend engineering**.  
+I thrive on turning real-world problems into scalable AI solutions—whether it's retrieval pipelines, agent workflows, or intelligent automation tools.
 
 ---
 
-## 🧰 Tools & Technologies
+- I'm currently working on: **RAG systems, LLM Agents, AI Bots, Backend APIs**
+- I'm currently learning: **Advanced Prompt Engineering, Vector Search, Rasa, Multi-Agent Systems**
+- I'm looking to collaborate on: **AI Projects, Agent Systems, NLP Tools, Automation**
+- Ask me about: **RAG, Vector Databases, Agents, Python Backend, NLP**
+- How to reach me: mail me → **maruthi.maddula1@gmail.com**
+- Fun fact: **I break AI systems just to rebuild them better 😄**
 
-### Languages
+---
+
+# Tools & Technologies
+
+### Languages:
 `Python` `JavaScript` `Java`
 
-### AI / ML
-`TensorFlow` `LangChain` `Sentence-Transformers` `FAISS` `ChromaDB`  
-`OpenAI` `HuggingFace` `Embeddings` `RAG` `LLM Agents` `NLP`
+### AI/ML Stack:
+`LangChain` `TensorFlow` `OpenAI` `Sentence-Transformers`
 
-### Backend
+### Web & Backend:
 `FastAPI` `Flask` `Django`
 
-### Bots & Agents
-`Rasa` `LLM Tools` `Agent Workflows`
+### DevOps & Infra:
+`Git` `Docker`
 
-### Developer Tools
-`Git` `GitHub` `Postman` `VS Code` `Google Antigravity`
+### Cloud Platforms:
+`AWS`
 
-### Design/Product
-`Figma`  
-
----
-
-# 🎯 Fun Projects I've Worked On
-
-### **🔹 AI-Powered Car Part Recognition**
-→ Identifies car parts using CV + RAG, providing manuals, part info, and suggestions.
-
-### **🔹 RAG Pipeline**
-→ Full pipeline with embeddings, chunking, vector search, generator logic, evaluation.
-
-### **🔹 Nyra AI Agent Bot**
-→ A multi-step conversational agent using Rasa + LangChain with custom tool integration.
-
-### **🔹 Credit Card Fraud Detection**
-→ Anomaly detection, model comparison, metrics evaluation.
+### Design/Product:
+`Figma`
 
 ---
 
-# 📊 GitHub Status
+# Fun Projects I've Worked On
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=maruthi-0101&layout=compact&theme=tokyonight)
+### **AI-Powered Car Part Recognition (Vision + RAG)**  
+→ An AI tool that identifies car parts from images and retrieves manuals, part details, and smart suggestions via RAG.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maruthi-0101&show_icons=true&theme=tokyonight)
+### **RAG Pipeline (Embeddings → Vector DB → Generator)**  
+→ A complete retrieval pipeline using FAISS/ChromaDB, optimized embeddings, and evaluation scripts.
+
+### **Nyra — AI Agent Bot (Rasa + LangChain)**  
+→ A custom conversational agent with tools, retrieval, and multi-step reasoning for real use cases.
+
+### **Credit Card Fraud Detection**  
+→ A machine learning system that detects unusual transaction patterns using feature engineering & classification models.
 
 ---
 
-# 🤝 Let's Connect
+# GitHub Status
+
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maruthi-0101&layout=compact&theme=onedark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maruthi-0101&show_icons=true&theme=onedark)
+
+---
+
+# Let's Connect
+
+> "I believe in building AI systems that not only work — but scale."
+
 **LinkedIn:** https://www.linkedin.com/in/maruthi-sundar-22ab76109/  
-**X (Twitter):** https://x.com/maruthisundar1  
-
-> “I build practical AI systems — from embeddings to agents.”  
+**X:** https://x.com/maruthisundar1  
+**Portfolio:** https://mywebsiteprotfolio.vercel.app
