@@ -10,7 +10,7 @@ I thrive on turning real-world problems into scalable AI solutions—whether it'
 - I'm currently learning: **Advanced Prompt Engineering, Vector Search, Rasa, Multi-Agent Systems**
 - I'm looking to collaborate on: **AI Projects, Agent Systems, NLP Tools, Automation**
 - Ask me about: **RAG, Vector Databases, Agents, Python Backend, NLP**
-- How to reach me: mail me → **maruthi.maddula1@gmail.com**
+- How to reach me: mail me → **maruthisundar2004@gmail.com** 
 - Fun fact: **I break AI systems just to rebuild them better 😄**
 
 ---
